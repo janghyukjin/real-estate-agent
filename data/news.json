@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-04T10:43:49.312204+00:00",
-  "total_count": 24732,
+  "updated_at": "2026-12-05T02:57:40.635659+00:00",
+  "total_count": 24801,
   "articles": [
     {
       "title": "분리과세로 세금 깎아준다더니 … 건보료가 개인 투자 발목잡나",
@@ -197855,6 +197855,558 @@
       "description": "세금·금리에 꺾인 서울 집값…하락장 시작됐나&nbsp;&nbsp;뉴시스",
       "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBsQUJucFFKbFRuWlk0QUg2c0oySERMbnNpb1JubEZWNE93QmxfcFpVUThUcjdqMmZsbFJKRmVBeFVsN2FYbHZoejA4dGRlNXJfbnJvSHBpS3R4VzN3TzdJRNIBeEFVX3lxTE9KaFVFckExcDdEWm1SbHlLZ1p3TXFpaWlBd2NCWnJ2NlNScnQ4V3Q2cnJYYk1GZGUzMmliSW5TQS1qeXlfM1dqQ1VieVM0QndaVzd1SmUwamR6Q242RmV3THhXaGRvNU5IMTVITEFHZ25MRjFYMmJQUg?oc=5",
       "pubDate": "Thu, 03 Dec 2026 21:00:00 GMT",
+      "source": "google",
+      "query": "전세 시장"
+    },
+    {
+      "title": "‘디에이치 반포124’ 분양가 3.3㎡당 9768만원…시세차익에 청약시장 관...",
+      "description": "예상 시세차익은 입주 시점의 부동산시장 상황과 주택형, 동·층별 입지 등에 따라 달라질 수 있다는 점은 고려해야한다. 절대적인 분양가가 높은 만큼 계약금과 중도금, 잔금 마련 등 청약자의 자금 조달 능력도 주요...",
+      "link": "https://theviewers.co.kr/View.aspx?No=4344812",
+      "pubDate": "Sat, 05 Dec 2026 10:56:00 +0900",
+      "source": "naver",
+      "query": "부동산 시세"
+    },
+    {
+      "title": "이특, 신사동 '120억' 건물주인데 월세 수입은 0원…1년째 '텅텅'",
+      "description": "최근 부동산 관련 채널과 전문가들의 분석에 따르면 이특은 2020년 9월 신사동 가로수길 인근의 토지와... 올해도 120억 원 안팎의 시세가 거론된다. 가치 상승이 곧 수익으로 이어지는 것은 아니다. 임차인이 없어도...",
+      "link": "https://www.tvreport.co.kr/entertainment/article/1096285/",
+      "pubDate": "Sat, 05 Dec 2026 10:51:00 +0900",
+      "source": "naver",
+      "query": "부동산 시세"
+    },
+    {
+      "title": "월 임대료만 1억 넘게 따박따박…23년 된 박찬호 빌딩 가치 '800억' 됐다",
+      "description": "한국인 최초 메이저리거 박찬호(53)가 현역 시절 매입해 신축한 서울 강남구 신사동 도산대로변 빌딩으로 20여 년 만에 약 650억원의 시세 차익을 거둔 것으로 추산됐다. 5일 부동산 유튜브 채널 '빌딩탭' 등에 따르면...",
+      "link": "https://view.asiae.co.kr/article/2026120510470897953",
+      "pubDate": "Sat, 05 Dec 2026 10:49:00 +0900",
+      "source": "naver",
+      "query": "부동산 시세"
+    },
+    {
+      "title": "\"내 생애 재건축 될까 했는데\"…집주인들 표정부터 바뀐 동네 [이슬기의...",
+      "description": "'제2의 반포' 꿈꾸는 여의도…한강 품은 신축 타운의 위력 시장 전문가들과 현지 부동산 업계가 여의도의... 물론 현재 여의도와 반포의 아파트 시세 격차는 여전히 상당한 편입니다. 구축 비율이 절대적인 데다 학군과...",
+      "link": "https://www.hankyung.com/article/2026120377776",
+      "pubDate": "Sat, 05 Dec 2026 10:31:00 +0900",
+      "source": "naver",
+      "query": "부동산 시세"
+    },
+    {
+      "title": "디에이치 반포124, 일반분양 당첨자 '대한민국 역대급 로또' 터진다",
+      "description": "이에 따라 당첨 시 주택형에 따라 수십억원에 달하는 시세차익이 기대되며, 대한민국 부동산 역사상 최대 규모의 '로또 청약'이 될 것이라는 전망이 나온다. 특히 5,007가구 대단지가 주는 압도적 스케일과 반포 한강변...",
+      "link": "https://www.rcast.co.kr/news/articleView.html?idxno=32250",
+      "pubDate": "Sat, 05 Dec 2026 10:26:00 +0900",
+      "source": "naver",
+      "query": "부동산 시세"
+    },
+    {
+      "title": "[부동산 돋보기] 신축 분양가는 시세가 아니다",
+      "description": "수도권은 871만7000원에서 1095만9000원으로, 25.7% 상승했다.같은 기간 신축 아파트 시세 상승률은 분양가 상승률을 밑돌았다. 한국부동산원 연령별 아파트 매매가격지수에 따르면, 2025년 9월부터 2026년 9월까지 서울의 준공...",
+      "link": "https://economychosun.com/site/data/html_dir/2026/11/30/2026113000004.html",
+      "pubDate": "Sat, 05 Dec 2026 10:18:00 +0900",
+      "source": "naver",
+      "query": "부동산 시세"
+    },
+    {
+      "title": "[이슈] 서울 아파트값 '94주 상승세' 꺾였지만…실수요자 부담 여전",
+      "description": "◆ 강남3구 이어 마용성도 약세…서울 아파트값 하락 전환 한국부동산원이 발표한 '11월 다섯째 주(11월... 주택 시세와 연동되는 데다 이를 부담하는 재원도 결국 자기자금이나 대출금이기 때문\"이라고 설명했다....",
+      "link": "http://www.sisafocus.co.kr/news/articleView.html?idxno=368495",
+      "pubDate": "Sat, 05 Dec 2026 10:14:00 +0900",
+      "source": "naver",
+      "query": "부동산 시세"
+    },
+    {
+      "title": "박정수, 230억 빌딩 ♥정을영에 줄수 있다는데…증여세는 ‘배보다 배꼽...",
+      "description": "지하 2층~지상 5층 규모로 부동산 플랫폼 밸류맵이 지난 6월 추정한 시세는 226억7000만원이다. 박정수는 2005년 이곳의 노후 건물을 매입해 2011년 신축했다. 당시 매입가는 약 28억원으로 추정된다. 박정수는 지난 7월...",
+      "link": "https://www.sportsseoul.com/news/read/1654443?ref=naver",
+      "pubDate": "Sat, 05 Dec 2026 09:25:00 +0900",
+      "source": "naver",
+      "query": "부동산 시세"
+    },
+    {
+      "title": "2년 8개월 상승장 막 내린 서울 부동산…'강남발 조정' 한강벨트 전면 ...",
+      "description": "서울 부동산 시장이 완연한 관망·조정 국면에 진입한 양상이다. 3일 한국부동산원이 발표한 11월 다섯째... 것이 시세 하방 압력을 키웠다는 분석이다. 상급지에서 시작된 냉기는 중상급지인 한강벨트 주요...",
+      "link": "https://www.thepublic.kr/news/articleView.html?idxno=329909",
+      "pubDate": "Sat, 05 Dec 2026 09:08:00 +0900",
+      "source": "naver",
+      "query": "부동산 시세"
+    },
+    {
+      "title": "'송도 대광로제비앙 모아엘가' 오는 7일부터 청약 접수 나선다",
+      "description": "▶시세보다 싸게 내 집 마련하는 비결…돈 되는 알짜 물건만 쏙쏙, 땅집고옥션 단지 앞에는 송도 11공구... KB부동산에 따르면 지난달 인천 아파트 전세가격은 전년 동월 대비 4.10% 올랐고, 전세수급지수는 181.26으로...",
+      "link": "https://realty.chosun.com/site/data/html_dir/2026/12/04/2026120402268.html",
+      "pubDate": "Sat, 05 Dec 2026 09:02:00 +0900",
+      "source": "naver",
+      "query": "부동산 시세"
+    },
+    {
+      "title": "부동산 돋보기 신축 분양가는 시세가 아니다 - economychosun.com",
+      "description": "부동산 돋보기 신축 분양가는 시세가 아니다&nbsp;&nbsp;economychosun.com",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBvSHhJVGpSRkZpVTU1SUM3dHJjTXp3ZnpES1RvUVJYSFpQbXlHQnlxZHpudDRQT3FNQ1RIWERrbUVKSWVvdUZ6TGpWTFFuLUVMajlnTnJqWVQ5LUZjQ09oVTZabDlaVW1QMEVlSWFIQ0Q1Y093OXlIbW82Y2lvUjA?oc=5",
+      "pubDate": "Mon, 30 Nov 2026 02:00:00 GMT",
+      "source": "google",
+      "query": "부동산 시세"
+    },
+    {
+      "title": "비싼 집만 더 올랐다… 경기도 부동산 ‘K자형 시세’ - 경인일보",
+      "description": "비싼 집만 더 올랐다… 경기도 부동산 ‘K자형 시세’&nbsp;&nbsp;경인일보",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5IRTVWVGdVc1RoUkdwLU1Qb1JyQ2JhM0FaYnRXVjdNZXhLLVEzOExDWXY1SHl6M1JJcjZSUjFUd0FJMng3WUZfcWxGY3M5UllqelE?oc=5",
+      "pubDate": "Wed, 02 Dec 2026 07:34:37 GMT",
+      "source": "google",
+      "query": "부동산 시세"
+    },
+    {
+      "title": "부동산원, '부동산테크' 전면 개편…시세·공시가격 한눈에 - 더팩트",
+      "description": "부동산원, '부동산테크' 전면 개편…시세·공시가격 한눈에&nbsp;&nbsp;더팩트",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBNVHJFbDZIU2NRbzlsLU0waEc3OTFPTzNpNHNZcVdDV3hsd0xobERQTFp2LS1WcHd6N2xpYUpZeXRtMjdCdnQ1V0o4N0V3aFYxRk9qekV5SlNEZ9IBVEFVX3lxTE84RGN3ZVI5OWFaZkdleDlFaVVybTZvdDZSR0tDUDREZkVVR0VUTF9Cd2o1NFFod2l5NTVjZDMwbVhLLWt4dlRhaGM5eE5SVUYtV3VWRw?oc=5",
+      "pubDate": "Tue, 01 Dec 2026 06:40:06 GMT",
+      "source": "google",
+      "query": "부동산 시세"
+    },
+    {
+      "title": "[영종 부동산] 11월 아파트 평균 거래가격 3억 8천만 원 수준…단지별 시세는 - 영종뉴스",
+      "description": "[영종 부동산] 11월 아파트 평균 거래가격 3억 8천만 원 수준…단지별 시세는&nbsp;&nbsp;영종뉴스",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5vakJjTnpFZXNKMVdLVzZRTnhUSGMzOE5KcEZvVGZVRFFsRzNhWUlwQWpWUHdZdnlyTWpHVTh3UWh1YnBBLUZoSzNCYVFsRlllNTYzMjFGU3E1UXF4MG0xYzdhRksyWmNUSVZFVw?oc=5",
+      "pubDate": "Wed, 02 Dec 2026 14:16:58 GMT",
+      "source": "google",
+      "query": "부동산 시세"
+    },
+    {
+      "title": "'집값 띄우기' 잡는다…허위거래 의심 미등기 1518건 전수 조사 - 한국방송뉴스",
+      "description": "'집값 띄우기' 잡는다…허위거래 의심 미등기 1518건 전수 조사&nbsp;&nbsp;한국방송뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1TSUNtUHZzU2ttVURoOWFoSV9oTTR1Q1VvUkJibXZKZ05IMm1lTmRVS1MxOXFEaEZZdXNBLU5obDJ3YWVFZm5pNlktLUFfSnlRb29wbF84RlU3cnN3RWc?oc=5",
+      "pubDate": "Wed, 02 Dec 2026 09:11:22 GMT",
+      "source": "google",
+      "query": "부동산 시세"
+    },
+    {
+      "title": "수급 엇박자에 분양가는 시세 2배…지방 미분양 해소 '난망' - 뉴시스",
+      "description": "수급 엇박자에 분양가는 시세 2배…지방 미분양 해소 '난망'&nbsp;&nbsp;뉴시스",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1mdEJuUUNkME84NHVGRWw0bkhkakVrRjk3XzJnN0NFZVpiZW5ya0d2aVJwRGZYdzdua2kzWTlQeG5XenQ3TWM2d1JnSHFjRGYzVG9aQzMxZGtMMUdxNmQtMkd5V0R1TEhtZW1LajdHc2x3aVdNWmJtONIBeEFVX3lxTE1mdEJuUUNkME84NHVGRWw0bkhkakVrRjk3XzJnN0NFZVpiZW5ya0d2aVJwRGZYdzdua2kzWTlQeG5XenQ3TWM2d1JnSHFjRGYzVG9aQzMxZGtMMUdxNmQtMkd5V0R1TEhtZW1LajdHc2x3aVdNWmJtOA?oc=5",
+      "pubDate": "Tue, 01 Dec 2026 06:09:55 GMT",
+      "source": "google",
+      "query": "부동산 시세"
+    },
+    {
+      "title": "추정 시세 '60억' 집주인 \"집값 내가 올렸냐\"…종부세 1500만원에 분노 - 머니투데이",
+      "description": "추정 시세 '60억' 집주인 \"집값 내가 올렸냐\"…종부세 1500만원에 분노&nbsp;&nbsp;머니투데이",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1qRTlfcUNMSEp4clFETWNrd0EtbkI5bWw2R3BoU1BMQmtFZDdfbjVIMGd2QV9RYnNkVHRTMzdqSFJJbXhkVklGdWo5Z2xoSEhTaUhZNkp5Wk5VeTdsYWswcGlhYURWb2VQZkHSAW9BVV95cUxObHZyTVM5RXdwVGpNd2lid0hEZW1CUmp1LU5Ibm1ucTBaN3IweU9zX19tMVFMeHd6QlVLTGxnaGttdzc5ZGVxcDdYcXRBQ0VpdWNqWENnQXNscWVSbzl6blk5dF9NanJ6dXYxOElsNmc?oc=5",
+      "pubDate": "Thu, 03 Dec 2026 00:11:12 GMT",
+      "source": "google",
+      "query": "부동산 시세"
+    },
+    {
+      "title": "등기 없는 신고가… 우리가 믿는 아파트 실거래가는 진짜인가 - 시사통신",
+      "description": "등기 없는 신고가… 우리가 믿는 아파트 실거래가는 진짜인가&nbsp;&nbsp;시사통신",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5xZVpOZ1ZmRTRmQ3IycEw1bGhVVE9Zbm9rcGFOZVRMQjRrNVhNMjJLQ3hBWnlwSGktSGl3VlFfTk1qWG05VlFFTFhjbVNjeHAyMmptb01IVHdSemtpYUdHQU1XOEtFREHSAWtBVV95cUxQV1pDbHZwYzBRbFZHU0hnb0F3dEZNN0dMTDluUmVhM1o0OFk0d0U1U0w4WG13Q0NHQWxMZW80TFVqV1dwa1hUaG5hM1lIdC01RklPTW92RXd5S3NlaERpa3c2RXhjbW1seTlkMA?oc=5",
+      "pubDate": "Thu, 03 Dec 2026 06:16:00 GMT",
+      "source": "google",
+      "query": "부동산 시세"
+    },
+    {
+      "title": "\"부동산 잘 모른다\"던 유재석...198억 땅에 건물 완공, 시세 '깜짝' - 머니투데이",
+      "description": "\"부동산 잘 모른다\"던 유재석...198억 땅에 건물 완공, 시세 '깜짝'&nbsp;&nbsp;머니투데이",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9yUmp4S2lSemk2ZWNtNXoxdnZqQ25oQTVwWjdHWmkyUUZNRkVEVE8tankwdVdPU0ROTVUzb0RNeUlwMjhHbkJnOUYySF9yazJPSFl6SW9QS0RhSVZ0SGNxTFVrQzQtcGJzOHJj0gFwQVVfeXFMTzc5eENrTW4xNVNBOXVxUVRsWFo1V0tCSzhDYkV0X3o3Y2tEOWpSVHFackR1LXlrbUFLcW1tR0pfU25SYXZKdmthbW51YnVIOXgyNmNuaTdtMmlYZVAteWtHVmVMRHREUFNLY0VlRkRIUw?oc=5",
+      "pubDate": "Sat, 21 Nov 2026 08:00:00 GMT",
+      "source": "google",
+      "query": "부동산 시세"
+    },
+    {
+      "title": "국토교통부, '27년 부동산 공시가격 시세반영률은 전년 수준 유지 - 외교저널",
+      "description": "국토교통부, '27년 부동산 공시가격 시세반영률은 전년 수준 유지&nbsp;&nbsp;외교저널",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1XRUJwM25CMFpXczYxNHZGc0ZSUFFYOVdHZlJWY1JzUkxWd01KbEZEX0VyUjVZblpRWnI4LTNOSWlaMjlLOWQ3TmNwWkt3aVRBSzY0ZnFFZjZucUxKcTNVS0p6M1Y?oc=5",
+      "pubDate": "Fri, 20 Nov 2026 07:50:08 GMT",
+      "source": "google",
+      "query": "부동산 시세"
+    },
+    {
+      "title": "국토교통부, '27년 부동산 공시가격 시세반영률은 전년 수준 유지 - climatepol.com",
+      "description": "국토교통부, '27년 부동산 공시가격 시세반영률은 전년 수준 유지&nbsp;&nbsp;climatepol.com",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1Md2ZoUGQ4X0J3Rlo4UkpGVnBSbUtfSEJuT2NYQWktcFdYRl82a1cyM0gwcG83ck95bWpid1kwLV9oVDZNMWpyaDFGcmJocHlNQlNBWHMyMVJuN0VSRjRvcHZqQkpfaGRvcVhLeg?oc=5",
+      "pubDate": "Fri, 20 Nov 2026 08:00:00 GMT",
+      "source": "google",
+      "query": "부동산 시세"
+    },
+    {
+      "title": "현실화율 동결에도…서울 고가 단지 '세 부담 확대' 전망 - 연합인포맥스",
+      "description": "현실화율 동결에도…서울 고가 단지 '세 부담 확대' 전망&nbsp;&nbsp;연합인포맥스",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE42ME5MaUpYTTRDWFkzTjMtRUdjTEo0UDB2OGZHMGFQM09XRWJ3WHNXWXVIUUh2aGw4ZG4wcG5NNEY0QmthdC1DN2lRM3YwVWtEZjFqY0l4UzRGX3poQnJCMWVvU3ctd2JlWndOMlc0N3E?oc=5",
+      "pubDate": "Fri, 20 Nov 2026 08:00:00 GMT",
+      "source": "google",
+      "query": "부동산 시세"
+    },
+    {
+      "title": "하노이 교외 부동산 시장: 호황 이후 유동성 압박이 나타나고 있다. - Vietnam.vn",
+      "description": "하노이 교외 부동산 시장: 호황 이후 유동성 압박이 나타나고 있다.&nbsp;&nbsp;Vietnam.vn",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQeGFERFRqaUJtaGJ3V0hOaERhTkRIOXdpQTF6b0FyYjI3QkFYVVp1LURHYVBqODhYb1MyeGFDaE9TLXdRVlppMG94SFpCVTZGNVROTnV0cXYwb3pXQl9YVDVXNzFwYURTYV9FNEJueXNFVjNISGYxTFI4M0UzTE1yZkRrQ0FjaTB4VVBjRXZuSQ?oc=5",
+      "pubDate": "Fri, 04 Dec 2026 13:50:31 GMT",
+      "source": "google",
+      "query": "부동산 시세"
+    },
+    {
+      "title": "공시가 현실화율 5년 연속 동결… 시세 변동만 반영 - 머니투데이",
+      "description": "공시가 현실화율 5년 연속 동결… 시세 변동만 반영&nbsp;&nbsp;머니투데이",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8wVTE3SmpSMmtLSWoxTkdVR2pTQUNoM0J1dEppTThIR0ZpeVg1QXQ3SlVLWHFfZ25lWmg3ZnVhb3AtWVY5UjNqU3pWcVFLb3RFUmJqeXhSOWRrYTIzZUZYU3hpdTBPQ2w3ZXfSAW9BVV95cUxPbU9LMjA5dzhiNWM5dUFLeXpleTF4ZVdlLXN4UkladlVxc25DMTliNnEyVkxhVk9uWjZlRWk2em5xWEpkTkZ1OEpfcGk4SUlNdnN6eGQ2UlpnX2MwRThQSzRCOUY2bU93aUVscnkzLVk?oc=5",
+      "pubDate": "Fri, 20 Nov 2026 08:00:00 GMT",
+      "source": "google",
+      "query": "부동산 시세"
+    },
+    {
+      "title": "한국부동산원, 시세·공시가격 한 눈에···플랫폼 '부동산테크' 개편 - 화이트페이퍼",
+      "description": "한국부동산원, 시세·공시가격 한 눈에···플랫폼 '부동산테크' 개편&nbsp;&nbsp;화이트페이퍼",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBsZGwzc3JVbUJjTXR2M24tUzViTFBZeEtURGxnYXpMVUpUdzcxazBJbEU2S3VEcW5oNXJ2ZU9raFczb0dObWJuMUstamVxX05VVHFvNnA4MHVuNm1fUGN4Z2ZYaUNNSFZiczBiTllLa9IBc0FVX3lxTE1ReFJNSHlFY2NzQVQ4VDJpQlVfZXVfN0pXNUxPTW9PS3l6NFJpQUlNZ3UxTndpaVhESnFPRUNCeUUwRXhxZUphd1FVNmtaY1Nwa3RPaElCNmRRb0h6a0RCU2Y3azhsNVE2T0NBNE45WFNrVzA?oc=5",
+      "pubDate": "Wed, 02 Dec 2026 06:49:19 GMT",
+      "source": "google",
+      "query": "부동산 시세"
+    },
+    {
+      "title": "싸게 사서 싸게 빌려준다, 공공매입임대 통할까 [뉴스Q]",
+      "description": "기존 비아파트 중심이었던 매입 대상도 아파트를 포함해 주거 형태에 제한을 두지 않기로 했다. 특히 세입자 거주 등으로 매매가 쉽지 않은 주택을 적극 매입하겠다는 방침이다. 주택연금 가입자 사망 등으로 연금...",
+      "link": "https://www.newsq.co.kr/news/articleView.html?idxno=501186",
+      "pubDate": "Sat, 05 Dec 2026 11:26:00 +0900",
+      "source": "naver",
+      "query": "아파트 매매"
+    },
+    {
+      "title": "[박근종 칼럼] 하락세로 돌아선 서울 집값, 안심 말고 양질의 주택 공급...",
+      "description": "한국부동산원이 지난 12월 3일 발표한'전국 주택가격 동향 조사 : 2026년 11월 5주(11월 30일 기준) 주간 아파트 가격 동향'에 따르면서울 아파트 매매가격 지수는 전주 대비 0.01% 내리며 94주 연속 상승 행진에 마침표를...",
+      "link": "https://www.mhns.co.kr/news/articleView.html?idxno=771743",
+      "pubDate": "Sat, 05 Dec 2026 10:10:00 +0900",
+      "source": "naver",
+      "query": "아파트 매매"
+    },
+    {
+      "title": "서울 집값 드디어 꺾였는데…일주일 새 급등한 군포·수원 권선 무슨 일...",
+      "description": "한국부동산원이 지난 4일 발표한 11월 다섯째 주(30일 기준) 주간아파트가격동향에 따르면 경기도 아파트 매매가격은 전주 대비 0.15% 상승했다. 전주(0.17%)보다 상승폭이 소폭 줄었지만 서울(-0.01%)과 인천(-0.02%)이 나란히...",
+      "link": "https://www.mk.co.kr/article/12226792",
+      "pubDate": "Sat, 05 Dec 2026 09:45:00 +0900",
+      "source": "naver",
+      "query": "아파트 매매"
+    },
+    {
+      "title": "강남서 시작된 '찬바람'…서울 아파트값 상승세 결국 꺾였다",
+      "description": "지난 3일 한국부동산원이 발표한 11월 다섯째 주(11월 30일 기준) 주간 아파트 가격 동향에 따르면 서울 아파트 매매가격은 전주 대비 0.01% 하락했다. 서울 아파트값이 하락한 것은 2024년 3월 둘째 주 이후 처음이다....",
+      "link": "https://www.thepublic.kr/news/articleView.html?idxno=329990",
+      "pubDate": "Sat, 05 Dec 2026 09:10:00 +0900",
+      "source": "naver",
+      "query": "아파트 매매"
+    },
+    {
+      "title": "아파트 매수 절반 이상이 3040세대⋯초등학교 인접 단지 인기",
+      "description": "5일 한국부동산원 통계정보시스템에 따르면 올해 1~9월 전국 아파트 매매거래 43만6294건 중 30·40대의 매입 건수는 23만6575건으로 전체의 54.2%를 차지했다. 어린 자녀를 둔 3040세대는 주택을 선택할 때 학교와의 거리와...",
+      "link": "https://www.etoday.co.kr/news/view/2656840",
+      "pubDate": "Sat, 05 Dec 2026 09:02:00 +0900",
+      "source": "naver",
+      "query": "아파트 매매"
+    },
+    {
+      "title": "“7억짜리 아파트 4억에 산다고?”…시흥 아파트 ‘줍줍’ 뜬다",
+      "description": "취소된 아파트 1가구가 4억원대에 다시 공급된다. 인접 단지의 동일 면적 아파트가 최근 7억원대에... 6건의 매매 거래가 이뤄졌다. 거래가격은 7억~7억6900만원으로 옵션 비용을 포함한 이번 공급가격보다 약...",
+      "link": "https://www.mk.co.kr/article/12226298",
+      "pubDate": "Sat, 05 Dec 2026 09:01:00 +0900",
+      "source": "naver",
+      "query": "아파트 매매"
+    },
+    {
+      "title": "한국부동산원, 전국 아파트 매매 0.03%·전세 0.07% 상승…서울 매매는 하락 - 국제뉴스",
+      "description": "한국부동산원, 전국 아파트 매매 0.03%·전세 0.07% 상승…서울 매매는 하락&nbsp;&nbsp;국제뉴스강남은 확 꺾이고, \"전세 없다\" 외곽은 '생존 매수'...서울 집값 전망은&nbsp;&nbsp;머니투데이서울 아파트값 95주 만에 하락… ‘마용성’ 모두 마이너스&nbsp;&nbsp;조선일보[그래픽] 서울 아파트 매매가격 변동률 추이&nbsp;&nbsp;연합뉴스서울 아파트 매매가격 0.01% 떨어져…2년 8개월 만에 하락 전환&nbsp;&nbsp;SBS 뉴스서울 아파트값 하락 전환…강남 내리고 노원·금천 올랐다 : 네이버 블로그&nbsp;&nbsp;Naver Blog서울 아파트값 95주 만에 하락 전환&nbsp;&nbsp;뉴시스서울 아파트 매매가격 0.01%↓…2년8개월만에 하락 전환&nbsp;&nbsp;매일경제 마켓서울 아파트값 94주 상승 행진 끝났다…강남3구 이어 마용성도 하락&nbsp;&nbsp;에너지경제신문",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBBek1Cd1hvY0Z0NUViNFdYR0hUVmlTejhiQlRtcFlmeVB3SjNXcnRKbFlsQWNOVGoxNjk2cVY3SklIMEV3TW1yTWRINk81RU1rZ3ZyZ3RtaGh1UTVHckNrb2pRLTRqSEN5QUMyZkxB?oc=5",
+      "pubDate": "Thu, 03 Dec 2026 11:16:14 GMT",
+      "source": "google",
+      "query": "아파트 매매"
+    },
+    {
+      "title": "서울 아파트값 95주 만에 하락…강남발 조정 서울 전역 확산하나 - 산경투데이",
+      "description": "서울 아파트값 95주 만에 하락…강남발 조정 서울 전역 확산하나&nbsp;&nbsp;산경투데이",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1xOUhpTXU3UHlwdG5EVElwWUV6Uy1tTTV2RllTdE9zdVBrLW93N2otak02UTZZTUQyb0Rpc2tkVHVCMGphZjdJSTVhNFpMdGFXd1ZDRDdyY0psSlNuaGJTamFCQ2tLVkhjaUNjWnRTdnTSAXRBVV95cUxOVnkxQUh4dUhEZUVSVXp0S1ZERlNuRjdVNW0wNURtQjVyMnVWdHdVTS0xNDJTY2JNNDBNSURRajIxTmN6WFUyVl9LeHNWd0pyZ2xVWUtIaFltU3dOYmdyblI0RXlHQ3RVdVhzVWhtTFFBeUZmeQ?oc=5",
+      "pubDate": "Sat, 05 Dec 2026 02:26:19 GMT",
+      "source": "google",
+      "query": "아파트 매매"
+    },
+    {
+      "title": "경기북부 아파트값 희비 '의정부↑·고양·파주↓'…전세는 '상승' - 뉴시스",
+      "description": "경기북부 아파트값 희비 '의정부↑·고양·파주↓'…전세는 '상승'&nbsp;&nbsp;뉴시스",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE05Y2pWeE9DLVdkVzFvcHl4WHgxVzQwNVZOTjV6RUYyY05kbHZXaFVnZnhhS21vOFlmUU5CSUxpN3lIQ1I4YldmdEg4c0otZWVxY2lqWFY5Y1BqMlp3TjdMN9IBeEFVX3lxTE1EdkNkeEpVaXktOV8tRDhhMVV6bnpOTmJHXzVNc2QtMHViRF83cEU4cmt0NHBpeTFfYjFaMmhZMVJ2RkhVTW1LRFFITF9ra1AxVGNHaEppcVA3OGl2cVpIdGRXVjM0VEgxV2pVMkRzMExZcHhiTk85WQ?oc=5",
+      "pubDate": "Fri, 04 Dec 2026 23:00:00 GMT",
+      "source": "google",
+      "query": "아파트 매매"
+    },
+    {
+      "title": "서울 아파트 매매가격 0.01% 하락…7개월 만에 마이너스 - 중기이코노미",
+      "description": "서울 아파트 매매가격 0.01% 하락…7개월 만에 마이너스&nbsp;&nbsp;중기이코노미",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1sc1N4cVdnekhlNnlMWmplNVl6OXY0VzdOcXd6NGRhZGlnYWJ1QTVvMFlBVkpyeEhSaHU0SHV2bFVfdjNOYURjajFGeTFYSEpiVjc2LXlGa2gwSmU4T09iYzJXZGZPWGdKcWc?oc=5",
+      "pubDate": "Thu, 03 Dec 2026 07:27:04 GMT",
+      "source": "google",
+      "query": "아파트 매매"
+    },
+    {
+      "title": "[통계로 보는 부동산] 서울 집값 하락 전환에 매수심리도 뚝…외곽은 여전히 강세 - 아주경제",
+      "description": "[통계로 보는 부동산] 서울 집값 하락 전환에 매수심리도 뚝…외곽은 여전히 강세&nbsp;&nbsp;아주경제",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5scldpcS1PbE1KQnZ2VTdITXM4MjdWU0tkRW93NWVxMmtmajRQSzNoa3B4TkZyaHhQdTd0Q081NlZ2TEtQZ1RETjJZTGRjQmZVU095WmxSbl9hZ9IBWEFVX3lxTE9oeFcxcWhmczNlMkc5UURWYUFKTTdYOVpFQ19OQ3dBa0sxTnVVR1lDZk1HMFNIX2ZsdVAyNlB3Wk9BSTFvak50SElBbTlqUzdNRXVSVEtRU2Y?oc=5",
+      "pubDate": "Fri, 04 Dec 2026 21:00:00 GMT",
+      "source": "google",
+      "query": "아파트 매매"
+    },
+    {
+      "title": "경기도 집값 5.4%·전셋값 5.7% 상승··아파트 전세 매물 1년 새 33% 감소 - 안성뉴스",
+      "description": "경기도 집값 5.4%·전셋값 5.7% 상승··아파트 전세 매물 1년 새 33% 감소&nbsp;&nbsp;안성뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1WMW00MHRteFVCdTc1VEwxVHM0Z25Jd2dYc1prS3p0RUpYRmEwaXJEMzNwZVM0Mllib2dPS1FnY0pMZlMxMnlKWDdxNExoR0dhSHZ2QXVfVjQwV25vZUVzSnJhNXM3UQ?oc=5",
+      "pubDate": "Fri, 04 Dec 2026 23:29:00 GMT",
+      "source": "google",
+      "query": "아파트 매매"
+    },
+    {
+      "title": "강남發 집값 하락…일시적 조정인가, 대세 하락인가[집값 기로①] - 뉴시스",
+      "description": "강남發 집값 하락…일시적 조정인가, 대세 하락인가[집값 기로①]&nbsp;&nbsp;뉴시스",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1TNDZhQVVvSG5fazhzVnNqXzNrVzM1a3RZWEJPdWQ3SlJ0ZFJNSkhWYXFzN2lUXzNnWDRteElZVTQ3UzhwZl84UElEOVd5dDlyQk1vZTY4T2RIcmVpdnlteNIBeEFVX3lxTFAtUnVPZ3pWZHBsM3ZZRkRUMlRzUXkzYTVDQUtqRXRFVWYzU0k2cVdaVFFWdDNFNWJWSW81aXU1cklwTXRKLThGdWVjcGtvTEk2OHRMaGdReS11SHhpWno5NldNZzBFODlfb3FsbC05NzN6R0tuTXhVWg?oc=5",
+      "pubDate": "Fri, 04 Dec 2026 21:00:00 GMT",
+      "source": "google",
+      "query": "아파트 매매"
+    },
+    {
+      "title": "서울 27억 원 아파트 매매 후 등기 안 해…‘집값 띄우기’ 조사 착수 - KBS 뉴스",
+      "description": "서울 27억 원 아파트 매매 후 등기 안 해…‘집값 띄우기’ 조사 착수&nbsp;&nbsp;KBS 뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5XZl9yV25COEkxY2FIY3BtVHdhNmtUR05sbWgza1I5bTB6cTJLLW9wUF9sTGVkNzZveE9SQU50Ul9MUjBfTENaUTU1ZFlYcWZKNk1KOVVvdlhPOUE?oc=5",
+      "pubDate": "Wed, 02 Dec 2026 02:10:00 GMT",
+      "source": "google",
+      "query": "아파트 매매"
+    },
+    {
+      "title": "140주만에 하락한 서울 아파트…더 떨어질까 - 세상을 바꾸는 시민언론 민들레",
+      "description": "140주만에 하락한 서울 아파트…더 떨어질까&nbsp;&nbsp;세상을 바꾸는 시민언론 민들레",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE02ZjNPZEUxOUpMa29TRmFQaVlZbHh0OEs0RUs1RGMxLUF2MnpOeVprOHk0R0NDX2dYd1VaTWFBakNxWFdIQmdzWkRPWTNWYzdYQjJ1QTRkNHc3SWlZWUIzeFd4dUVqVE9FNzlTNQ?oc=5",
+      "pubDate": "Fri, 04 Dec 2026 05:00:00 GMT",
+      "source": "google",
+      "query": "아파트 매매"
+    },
+    {
+      "title": "전국 아파트 매매시장 상승세 둔화…서울·지방 하락 전환 - THE NEWS",
+      "description": "전국 아파트 매매시장 상승세 둔화…서울·지방 하락 전환&nbsp;&nbsp;THE NEWS",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE45aGt6M1l4LVJqMU1VQVVtQ3JqSUp4Ym5IMXhCNTdUU19GY0FQRzFhZURXMjFKZVhrUVViZGVKRV90QlFyZHQyenJBR1hOUWJ4SFJRaFZBai1aMlQxU2JXZVg4SmE4S3d1QXBfbFZyTdIBb0FVX3lxTE45aGt6M1l4LVJqMU1VQVVtQ3JqSUp4Ym5IMXhCNTdUU19GY0FQRzFhZURXMjFKZVhrUVViZGVKRV90QlFyZHQyenJBR1hOUWJ4SFJRaFZBai1aMlQxU2JXZVg4SmE4S3d1QXBfbFZyTQ?oc=5",
+      "pubDate": "Thu, 03 Dec 2026 07:37:56 GMT",
+      "source": "google",
+      "query": "아파트 매매"
+    },
+    {
+      "title": "고가 아파트값 내리고 중저가 오르고…청년 내 집 마련 문턱은 - 한국공공정책신문",
+      "description": "고가 아파트값 내리고 중저가 오르고…청년 내 집 마련 문턱은&nbsp;&nbsp;한국공공정책신문",
+      "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE93cFY3N1hwMkh5VXJCODlyNm9zYUpnRURXOFY1Smg4UlhkUGEtR0pBMHZDcFdRUGVZcnUtZGJ1VGRMRzA?oc=5",
+      "pubDate": "Sat, 05 Dec 2026 00:29:09 GMT",
+      "source": "google",
+      "query": "아파트 매매"
+    },
+    {
+      "title": "호가와 실거래가의 간극, 진짜 집값은 얼마인가?[손바닥부동산] - 이데일리",
+      "description": "호가와 실거래가의 간극, 진짜 집값은 얼마인가?[손바닥부동산]&nbsp;&nbsp;이데일리",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNMlFOOTAxWFBHcTJHY3hKX3M4MFdpcU5LdkxqcHlCSlljRHpXd05wOHRUajZ5ZDhJWXBkOXlnR1QzakF3ZklmVC1QUEVsTGNveHphUW9Xc05mWEpqUWpsUV8yOWhZMnY4SFJrVHZyQ05qclBTLWdFbVh0Mms1alZWdQ?oc=5",
+      "pubDate": "Fri, 04 Dec 2026 22:00:04 GMT",
+      "source": "google",
+      "query": "아파트 매매"
+    },
+    {
+      "title": "경기도 아파트 전세 매물 지난해보다 33% 감소...서울 대비 2배 - 경인방송 뉴스",
+      "description": "경기도 아파트 전세 매물 지난해보다 33% 감소...서울 대비 2배&nbsp;&nbsp;경인방송 뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9WS1o2cmdQbjJ2b2lmRWpEV0xtTnAyYXRXd0xqWDRCZ1hZSHBSR3ViQnpjSnBPNWlPNG5wUVBSVkFWa1llOUlmRnlab3pWZ0EyeVZkcVQ0OU04Z0U1Wm5JSGVOVkrSAWhBVV95cUxOd3RZTmpxa2J1TV83QUw5eDFCVWRwX2dOWFNvTnNmN2tjNDJsV194Q05CdjJmQ0dhYlYxaUdwaW9XdVNEUkxQU0EycWpSbkxweEh0UEdEdlNBMUYzTzhjOXVKRnN6eXBLZw?oc=5",
+      "pubDate": "Fri, 04 Dec 2026 09:00:00 GMT",
+      "source": "google",
+      "query": "아파트 매매"
+    },
+    {
+      "title": "경기 아파트 전세 매물 1년 새 33% 감소…전셋값 7.6% 올랐다 - 글로벌에픽",
+      "description": "경기 아파트 전세 매물 1년 새 33% 감소…전셋값 7.6% 올랐다&nbsp;&nbsp;글로벌에픽",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1jeERnLWFxSjN0a2dzZEx2Z2dPb1VFZmhYSTg1el9jODdONGhpZE11LTFfS241Rk0tdi13STE1Z2Z6M1VlZXZlaEJZX0ZpbFEyX3RWSy1rUjEzeWJTUkM5RWxxLXRpVGJCNWh3aDVtR0ZZQ3BiUlJwVGM0QVo?oc=5",
+      "pubDate": "Fri, 04 Dec 2026 22:05:50 GMT",
+      "source": "google",
+      "query": "아파트 매매"
+    },
+    {
+      "title": "\"소득명세서 뽑아오세요\"…강남 아파트 사려다 벌어진 일 - 한국경제",
+      "description": "\"소득명세서 뽑아오세요\"…강남 아파트 사려다 벌어진 일&nbsp;&nbsp;한국경제",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBObzcwTWFaQlRUcXU4X2NXTmJTUzRoSWV4V3ZDcUlKR2N5ejBEV0JOUXB4SkhWUEVxY0JWTDJleXg1dkRaZFNuc2N6QmlsSGxZRmo5VUJqMWd0Zw?oc=5",
+      "pubDate": "Fri, 04 Dec 2026 08:19:58 GMT",
+      "source": "google",
+      "query": "아파트 매매"
+    },
+    {
+      "title": "대출규제에 전세난까지…‘15억 이하’ 소형 아파트로 몰리는 무주택자 - 데일리안",
+      "description": "대출규제에 전세난까지…‘15억 이하’ 소형 아파트로 몰리는 무주택자&nbsp;&nbsp;데일리안",
+      "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPS2JTVlRLVkZJeGRPVHZWejA3eHA4SnZTb29NeEY3SV9xbkFZcVRRampuWS1PTXNuNW5DajhFeG9CZVpYWmRERXVOcGJnbVp6STJuVFZSTWVCYUdNN0VkM2ZYaldKZzhQRmlCX0lvSWQwbFFCSmc1d1N0cVVLNGdGTEVSWlFJX1FfNEZyYU5BRDNaTU1JNS05VjNkV1dGeEFoZFZjT3UwV25mMWlXcjVjdVBCV1lscTduZExQWXZPVlY5OV9TNHdlamFsNnQtWi1wcTI2ZWpUck01cHdPam5uTlhHY0YwaUhpbHo4RG43d1FLMUxTMGxiRERGeDU2N1lkY3dRcUh6aHFpWk5sdC00d1VLUmtyY2Fp?oc=5",
+      "pubDate": "Fri, 04 Dec 2026 23:03:00 GMT",
+      "source": "google",
+      "query": "아파트 매매"
+    },
+    {
+      "title": "[e키워드] 서울 아파트값 95주 만에 하락…강남3구가 끌어내렸다 - 시사저널e",
+      "description": "[e키워드] 서울 아파트값 95주 만에 하락…강남3구가 끌어내렸다&nbsp;&nbsp;시사저널e",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBUbkt0V2FtY0NHaW5NdGRLR1laWnBLVndUazhaWTRsMktBYzhrRDhSck9xYXE3NVlkUm5qT20ySE9HVHhJcV9UTi1vNDh4dDhDZDhyaUZobmNlRDhITWpXZW1XcDV6NDRFLVNZeTFhOFRYUQ?oc=5",
+      "pubDate": "Fri, 04 Dec 2026 02:31:41 GMT",
+      "source": "google",
+      "query": "아파트 매매"
+    },
+    {
+      "title": "강남서 시작된 ‘찬바람’…서울 아파트값 상승세 결국 꺾였다 - 더퍼블릭",
+      "description": "강남서 시작된 ‘찬바람’…서울 아파트값 상승세 결국 꺾였다&nbsp;&nbsp;더퍼블릭",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA0R3pIRDZvUVZDci04TmNxZ3BlMmF5eHFlS3pNY1hFbDM2OGFTQW01WjQyOHBwbmdoQkxsQU1rMnQwOWtnTGdtZlVxZDl2RVN2Rk5KMDd4c0tyUDVKVnNiUG04RC1LUFpZRXlF0gFvQVVfeXFMTnIxdDRmeWxYVWJ1OWtlMW5YNEpNb090WGUtRFRfU1Q1WEpQTUxENU5Ja0VvTUVpV09qb0tkT2dySUY5aW9Bd3hPRVZqUVhBeVBoRUMzX3lfRVNNR2RjQnVGQUhGQUFTY2NKZmxPa3Vz?oc=5",
+      "pubDate": "Sat, 05 Dec 2026 00:09:46 GMT",
+      "source": "google",
+      "query": "아파트 매매"
+    },
+    {
+      "title": "11월 아파트 매매 실거래가 - 무안신문",
+      "description": "11월 아파트 매매 실거래가&nbsp;&nbsp;무안신문",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBSWTdSOFRzcjk4anJsYW9hS2dYd0tlRWMtdFFVRkFpT2xYaHVnNGlVZk4ybFdIZld6a0dXaW9IX3ZZLVpJQ1RES3R0alVzTkpwS3J0ZVdBSG9zQUdPRl9ZcFhJX0V6RjlIS3fSAW5BVV95cUxOVkVpcGdXUmxnZGtwX1cybWNYOEdEMTZlVGN1bW1EOXQ3alVLUGpaS2VZTkMzWlJKLXNCMDlSd1NXM0tjeV9CRnZIZkhsWnJibk5LaXZVa3k5SkppcktlNHA0NUNBZnh4VXduQWpidw?oc=5",
+      "pubDate": "Tue, 01 Dec 2026 00:30:09 GMT",
+      "source": "google",
+      "query": "아파트 매매"
+    },
+    {
+      "title": "대출 규제가 만든 ‘15억 키 맞추기’…노도강 ‘들썩’ - 매일경제",
+      "description": "대출 규제가 만든 ‘15억 키 맞추기’…노도강 ‘들썩’&nbsp;&nbsp;매일경제",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBWUGg0MTJ5UTAwQlliSHBFZ20tX290RUY2REdNMU1uekJ3Mkw4VVhpcUJkTVBmTU9XMDBxckRQbWtDeHg2Wm9qUzhCcnVYNFpaczlrWg?oc=5",
+      "pubDate": "Fri, 04 Dec 2026 07:41:04 GMT",
+      "source": "google",
+      "query": "아파트 매매"
+    },
+    {
+      "title": "아파트 매입 절반 이상 3040세대…초등학교 인접 단지 선호 뚜렷 - 로이슈",
+      "description": "아파트 매입 절반 이상 3040세대…초등학교 인접 단지 선호 뚜렷&nbsp;&nbsp;로이슈",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE45MEFKMHhod1BLUm8tTzdjVUw0SmpVTGZJRU9tU0F0NFdyV3Z0eFJTRG51U3JaUzBZMy1saE5TU1hwcWJGdjVoa2wwaHZWS3RfalNiQkhhVEM5VXBfN0h3eGhrSUxxVEs5QlpGaWk5UXJxQnY5eEVMNE1B?oc=5",
+      "pubDate": "Fri, 04 Dec 2026 07:15:44 GMT",
+      "source": "google",
+      "query": "아파트 매매"
+    },
+    {
+      "title": "[박근종 칼럼] 서울 아파트값 하락 추세 확산, 전월세 안정에도 만전 기해야 - 시사프리신문",
+      "description": "[박근종 칼럼] 서울 아파트값 하락 추세 확산, 전월세 안정에도 만전 기해야&nbsp;&nbsp;시사프리신문",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9lV0tlRmtxTElxWkIyX0tqVm5ZNl9yTzFlcHRjLUtLTF9IX0I2ZnBVSkE0M2wzQ1FTZFduTjVJUmh2VWthQ29UbkZOaDBzbkRGTnhGdUdtUnpHZw?oc=5",
+      "pubDate": "Wed, 02 Dec 2026 19:01:42 GMT",
+      "source": "google",
+      "query": "아파트 매매"
+    },
+    {
+      "title": "윤석열 내란 2년에도 사과 안 한 국힘, 언론의 쏟아진 비판",
+      "description": "한겨레는 <심화되는 자산·소득 불평등, 격차완화 정책 매진을>에서 자산 과세와 재분배 강화를 요구했다.... 부동산 시장 안정과 청년층의 자산 형성 기회 확대도 요구했다. 반면 한국경제는 <자산·소득 양극화 최악…'돈...",
+      "link": "https://www.mediatoday.co.kr/news/articleView.html?idxno=338917",
+      "pubDate": "Sat, 05 Dec 2026 11:48:00 +0900",
+      "source": "naver",
+      "query": "부동산 정책"
+    },
+    {
+      "title": "BC주 공무원 사무실 복귀, 납세자 부담 커지나",
+      "description": "상업용 부동산 전문업체 콜리어스는 약 4만 명의 공무원이 사무실에서 근무하려면 직원 배치 방식과 1인당... 않은 정책이라고 비판했다. 노조는 엔지니어와 변호사, 약사, 산림관리 전문가 등에게 적용되는...",
+      "link": "https://www.koreadaily.com/article/20261204184312854",
+      "pubDate": "Sat, 05 Dec 2026 11:44:00 +0900",
+      "source": "naver",
+      "query": "부동산 정책"
+    },
+    {
+      "title": "추경호 “이번이 마지막 기회”… TK신공항, 대통령 약속에도 남은 ‘돈...",
+      "description": "사업비를 회수하기까지 필요한 건설 자금을 먼저 확보해야 하는 데다 종전 부지의 개발 수익도 부동산... ■ “필요하면 논쟁도 해야”… 시장 판단에 이견 제기 독려 이날 회의에서 추 시장은 간부 공무원들에게 정책 결정...",
+      "link": "https://www.jibs.co.kr/news/articles/articlesDetail/68289?feed=na",
+      "pubDate": "Sat, 05 Dec 2026 11:35:00 +0900",
+      "source": "naver",
+      "query": "부동산 정책"
+    },
+    {
+      "title": "빚 15억까지 손봐준다...원금은 최대 90%가 사라진다고?",
+      "description": "개인사업자의 경우 이미 폐업 절차를 밟았더라도 지원할 수 있지만 폐업한 법인 사업자는 지원 대상에서 제외되며, 부동산 임대업이나 법무·회계·세무 등 소상공인 정책자금 융자 제외 업종에 해당하는 전문직종...",
+      "link": "https://www.gukjenews.com/news/articleView.html?idxno=3773151",
+      "pubDate": "Sat, 05 Dec 2026 11:30:00 +0900",
+      "source": "naver",
+      "query": "부동산 정책"
+    },
+    {
+      "title": "“같은 집 살려면 3억 더”…갱신권 다 쓴 성북구 세입자들 ‘악!’ [부...",
+      "description": "51억원↑…월 633만원씩 모아야 공급 제한·실거주 중심 정책 전세가 상승 압력 “이미 많은 임차인... 5일 한국부동산원 주간 아파트가격동향에 따르면 지난달 30일 기준 성북구의 올해 아파트 전세가격 누적...",
+      "link": "https://biz.heraldcorp.com/article/10959899?ref=naver",
+      "pubDate": "Sat, 05 Dec 2026 11:00:00 +0900",
+      "source": "naver",
+      "query": "부동산 정책"
+    },
+    {
+      "title": "[전문가 기고] 유언과 신탁, 달라지는 상속의 기준",
+      "description": "작성 이후 사망에 이르기까지 보유하던 부동산을 매각하거나 재산을 남기려던 가족이 먼저 세상을 떠나는 등 예상하지 못한 변화가 생길 수 있다. 가족들이 유언장의 존재 자체를 모르는 경우도 있다. 올해 사법정책연구원...",
+      "link": "https://www.seoulfn.com/news/articleView.html?idxno=644829",
+      "pubDate": "Sat, 05 Dec 2026 11:00:00 +0900",
+      "source": "naver",
+      "query": "부동산 정책"
+    },
+    {
+      "title": "[BOOKS] 첨단 기술 강국인가, 위기의 경제인가… 중국의 두 얼굴",
+      "description": "기술혁신을 성장 동력으로 삼으려는 중국의 산업 정책이 한국에 가져올 위기와 기회를 짚는다.반면 중국 경제 내부의 균열도 다룬다. 저자는 부동산 침체를 중국 경제의 고질적인 문제로 지목하고, 소비 위축의 징후로...",
+      "link": "https://economychosun.com/site/data/html_dir/2026/11/30/2026113000014.html",
+      "pubDate": "Sat, 05 Dec 2026 10:18:00 +0900",
+      "source": "naver",
+      "query": "부동산 정책"
+    },
+    {
+      "title": "유희태 완주군수, 선거법 불기소 처분…\"정책과 실력으로 승부하는 통합...",
+      "description": "걷어내고 정책과 실력으로 경쟁하는 정치문화를 만들겠다고 밝혔다. 유 군수는 \"선거 전후 각종 의혹과... 실제로 지난 지방선거 당시 차명 부동산 매입 의혹을 보도한 기자가 허위사실 공표 혐의로 수사기관에 송치됐고...",
+      "link": "http://www.domin.co.kr/news/articleView.html?idxno=1577899",
+      "pubDate": "Sat, 05 Dec 2026 10:14:00 +0900",
+      "source": "naver",
+      "query": "부동산 정책"
+    },
+    {
+      "title": "성남시의회 국민의힘협의회 “부동산 규제 정상화 환영” - 일간경기",
+      "description": "성남시의회 국민의힘협의회 “부동산 규제 정상화 환영”&nbsp;&nbsp;일간경기",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5tTWpZR0hPS0xsaF9KN1FLbGhwdUtVeXlKRkM4NHl4VkRaWmZjRFBIcll5Yy1NbWRKcmlYcHFaM1Foa3BVSk1jSVdTcjFGdjVxNzloQnJ1YV93U25BLW9lOHB4UERWLUR3?oc=5",
+      "pubDate": "Wed, 02 Dec 2026 05:57:38 GMT",
+      "source": "google",
+      "query": "부동산 정책"
+    },
+    {
+      "title": "[N2 포커스] '똘똘한 한 채' 지고 외곽 뜬다…노도강 집값·거래 급증",
+      "description": "직방에 따르면 12월 서울 입주 예정 물량은 2개 단지 903세대에 불과해 전세 시장의 공급 부족은 연말에도 이어질 전망이다. 다만 외곽의 상승세도 최근 둔화하는 조짐을 보이고 있다. 동북권 주간 상승률은 10월...",
+      "link": "https://www.news2day.co.kr/article/20261204500052",
+      "pubDate": "Sat, 05 Dec 2026 06:32:00 +0900",
+      "source": "naver",
+      "query": "전세 시장"
+    },
+    {
+      "title": "[사설] 서울 아파트값 95주 만에 하락… 실수요자는 냉가슴",
+      "description": "가장 큰 문제는 말라버린 전세 시장이다. 매매와 달리 전셋값은 변함없이 95주 연속 상승세를 이어갔다. 경기도에선 지난해보다 전세 매물이 33%나 줄면서 전체 주택 전셋값이 5.7%나 올랐다고 한다. 이날 홍지선 국토교통부...",
+      "link": "https://www.hankookilbo.com/news/article/A2026120411480004341?did=NA",
+      "pubDate": "Sat, 05 Dec 2026 00:10:00 +0900",
+      "source": "naver",
+      "query": "전세 시장"
+    },
+    {
+      "title": "부산 아파트값, 9주 연속 하락… 사상 구축·사하 대단지 약세 뚜렷",
+      "description": "전세시장에서는 부산이 전주(0.05%)보다 오름폭이 줄어든 0.04% 상승을 기록했다. 해운대구가 0.13%를 기록하며 좌동·우동 구축 위주로 상승을 주도했고 북구도 0.08%로 만덕·덕천동 대단지가 힘을 보탰다. 남구(0.06...",
+      "link": "https://www.viva100.com/article/20261204500784",
+      "pubDate": "Fri, 04 Dec 2026 16:12:00 +0900",
+      "source": "naver",
+      "query": "전세 시장"
+    },
+    {
+      "title": "경기도 아파트 전세 매물 1년 새 33%↓…전셋값·월셋값↑ - 동방일보",
+      "description": "경기도 아파트 전세 매물 1년 새 33%↓…전셋값·월셋값↑&nbsp;&nbsp;동방일보",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE56WWRneGRTLWw0dzZLMXBZM0k5OElDQVNEY0RTQ1A1NFZvXzlWRkI4QTM3VlllVE5UNi1XTXJsMmN4TmE5U0xsaUpOcnpsT1RzX2lBU0k5eTdOVXpMLUlDLXBoU2pUQU95MUNfcW4ydWQ5WEU?oc=5",
+      "pubDate": "Sat, 05 Dec 2026 00:22:23 GMT",
+      "source": "google",
+      "query": "전세 시장"
+    },
+    {
+      "title": "\"내년 전세 만기인데 갈 곳 없다\"…임박한 전세대란에 대책 없나 - 이데일리TV",
+      "description": "\"내년 전세 만기인데 갈 곳 없다\"…임박한 전세대란에 대책 없나&nbsp;&nbsp;이데일리TV",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5yUTlfQld2NFBsZS03RHljNGoyZlp1b1NVM21yc0hjdTluT3RWbWd4S3dLZ2xRUWRWNjhNVzhyY0ptSDlrLWY1UGhyaG1kaU45SVlNbVYxRlNBQ3plYmtJZzNxUTdxZnZFUkRDUHVoaG1iRW9pNmlwUERwRQ?oc=5",
+      "pubDate": "Thu, 03 Dec 2026 09:43:00 GMT",
+      "source": "google",
+      "query": "전세 시장"
+    },
+    {
+      "title": "서울 집값 94주 상승 신화 끝났다…강남은 하락, 전세는 고공행진 - 유스연합",
+      "description": "서울 집값 94주 상승 신화 끝났다…강남은 하락, 전세는 고공행진&nbsp;&nbsp;유스연합",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1nRC1hdS1tYnZoY05YTVppS1ZTT09EQjRPa18weVdsaXdxQXBZQlRaSlRvZ05yaGJIWXpJVTMwZjBWWmZ4T0hfZjJENXpLaEJVZDJn?oc=5",
+      "pubDate": "Fri, 04 Dec 2026 03:27:38 GMT",
+      "source": "google",
+      "query": "전세 시장"
+    },
+    {
+      "title": "갭투자 위한 전세살이 규제 ‘초읽기’… 9.3조 1주택 전세대출 만기 연장 조인다 - 더퍼블릭",
+      "description": "갭투자 위한 전세살이 규제 ‘초읽기’… 9.3조 1주택 전세대출 만기 연장 조인다&nbsp;&nbsp;더퍼블릭",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBlU0VoS3FFU0QtN3pkblk1V3hBVDVqaU91a0loZ0RVVjIxZDFIUVpRR0NmcGZpOFpGNk9KMjNKcTdHY3k2aU1TeVY4OFlaMklJbURISXB5QkhJdTdoWnlIM0lRTlJWVUVmc3BN0gFvQVVfeXFMTlpXc0tIbnRLWmxyYml0Zmt4akZoOVZUZUw2QXh4dUUyZUZ3bVM1ZDZLTHhtRmZNVy1fSlZPSnlscmpZcDFmR0hYN2QwRFRzQ0xreDBlVWFQR0twN2JrQWNkWFlsNHJMTzdqRGVIWUxn?oc=5",
+      "pubDate": "Fri, 04 Dec 2026 06:40:31 GMT",
       "source": "google",
       "query": "전세 시장"
     }
